@@ -1,0 +1,64 @@
+WARNING:django.request:Not Found: /
+WARNING:django.request:Method Not Allowed: /api/token/
+ERROR:moderation.views:AI error: The api_key client option must be set either by passing api_key to the client or by setting the OPENAI_API_KEY environment variable
+ERROR:django.request:Internal Server Error: /api/submit-review/
+ERROR:moderation.views:AI error: The api_key client option must be set either by passing api_key to the client or by setting the OPENAI_API_KEY environment variable
+ERROR:django.request:Internal Server Error: /api/submit-review/
+ERROR:moderation.views:AI error: The api_key client option must be set either by passing api_key to the client or by setting the OPENAI_API_KEY environment variable
+ERROR:django.request:Internal Server Error: /api/submit-review/
+WARNING:django.request:Unauthorized: /api/submit-review/
+ERROR:moderation.views:AI error: The api_key client option must be set either by passing api_key to the client or by setting the OPENAI_API_KEY environment variable
+ERROR:django.request:Internal Server Error: /api/submit-review/
+INFO:django.utils.autoreload:C:\Users\user\OneDrive\Documents\Desktop\Domo Project\moderation\views.py changed, reloading.
+2025-12-22 12:50:14,177 - INFO - C:\Users\user\OneDrive\Documents\Desktop\Domo Project\mysite\settings.py changed, reloading.
+2025-12-22 12:51:49,498 - INFO - C:\Users\user\OneDrive\Documents\Desktop\Domo Project\mysite\settings.py changed, reloading.
+2025-12-22 16:17:47,921 - ERROR - Unexpected AI error: AttributeError: 'Categories' object has no attribute 'spam'
+2025-12-22 16:17:47,923 - ERROR - Internal Server Error: /api/submit-review/
+2025-12-22 16:24:43,005 - INFO - C:\Users\user\OneDrive\Documents\Desktop\Domo Project\moderation\views.py changed, reloading.
+2025-12-22 16:25:00,707 - WARNING - Unauthorized: /api/submit-review/
+2025-12-22 16:26:12,010 - ERROR - Unexpected AI error: RateLimitError: Error code: 429 - {'error': {'message': 'Too Many Requests', 'type': 'invalid_request_error', 'param': None, 'code': None}}
+2025-12-22 16:26:12,011 - ERROR - Internal Server Error: /api/submit-review/
+2025-12-22 16:33:09,030 - INFO - C:\Users\user\OneDrive\Documents\Desktop\Domo Project\moderation\views.py changed, reloading.
+2025-12-22 16:33:30,499 - WARNING - Unauthorized: /api/submit-review/
+2025-12-22 16:34:13,456 - ERROR - OpenAI Rate Limit Error: Error code: 429 - {'error': {'message': 'Too Many Requests', 'type': 'invalid_request_error', 'param': None, 'code': None}}
+2025-12-22 16:34:13,457 - WARNING - Too Many Requests: /api/submit-review/
+2025-12-22 16:35:47,373 - INFO - C:\Users\user\OneDrive\Documents\Desktop\Domo Project\moderation\views.py changed, reloading.
+2025-12-22 16:37:20,782 - WARNING - Unauthorized: /api/submit-review/
+2025-12-22 16:37:52,521 - WARNING - Unauthorized: /api/token/
+2025-12-22 16:38:23,613 - ERROR - OpenAI Rate Limit Error: Error code: 429 - {'error': {'message': 'Too Many Requests', 'type': 'invalid_request_error', 'param': None, 'code': None}}
+2025-12-22 16:38:23,614 - WARNING - Too Many Requests: /api/submit-review/
+2025-12-22 16:55:28,778 - INFO - C:\Users\user\OneDrive\Documents\Desktop\Domo Project\moderation\views.py changed, reloading.
+OpenAI Rate Limit Error: Error code: 429 - {'error': {'message': 'Too Many Requests', 'type': 'invalid_request_error', 'param': None, 'code': None}}
+OpenAI Rate Limit Error: Error code: 429 - {'error': {'message': 'Too Many Requests', 'type': 'invalid_request_error', 'param': None, 'code': None}}
+OpenAI Rate Limit Error: Error code: 429 - {'error': {'message': 'Too Many Requests', 'type': 'invalid_request_error', 'param': None, 'code': None}}
+OpenAI Rate Limit Error: Error code: 429 - {'error': {'message': 'Too Many Requests', 'type': 'invalid_request_error', 'param': None, 'code': None}}
+OpenAI Rate Limit Error: Error code: 429 - {'error': {'message': 'Too Many Requests', 'type': 'invalid_request_error', 'param': None, 'code': None}}
+2025-12-23 00:27:44,406 - WARNING - Unauthorized: /api/token/
+2025-12-23 00:28:00,699 - WARNING - Unauthorized: /api/token/
+2025-12-23 00:33:08,379 - WARNING - Unauthorized: /api/flagged-reviews/
+2025-12-23 00:40:08,815 - WARNING - Unauthorized: /api/flagged-reviews/
+2025-12-23 00:46:13,869 - WARNING - Unauthorized: /api/submit-review/
+2025-12-23 00:47:02,860 - WARNING - Unauthorized: /api/flagged-reviews/
+2025-12-23 00:47:17,767 - WARNING - Unauthorized: /api/flagged-reviews/
+2025-12-23 00:47:26,352 - WARNING - Not Found: /api/
+2025-12-23 00:47:55,768 - WARNING - Not Found: /api/ flagged-reviews/
+2025-12-23 00:48:11,029 - WARNING - Unauthorized: /api/flagged-reviews/
+2025-12-23 00:53:57,146 - INFO - C:\Users\user\OneDrive\Documents\Desktop\DomoAnalitic\Domo Project\mysite\urls.py changed, reloading.
+2025-12-23 00:54:08,681 - WARNING - Unauthorized: /api/flagged-reviews/
+2025-12-23 00:54:28,822 - INFO - C:\Users\user\OneDrive\Documents\Desktop\DomoAnalitic\Domo Project\mysite\urls.py changed, reloading.
+2025-12-23 00:55:36,482 - WARNING - Unauthorized: /api/flagged-reviews/
+2025-12-23 01:07:10,525 - INFO - C:\Users\user\OneDrive\Documents\Desktop\DomoAnalitic\Domo Project\moderation\urls.py changed, reloading.
+2025-12-23 01:07:28,624 - INFO - C:\Users\user\OneDrive\Documents\Desktop\DomoAnalitic\Domo Project\moderation\views.py changed, reloading.
+2025-12-23 01:12:33,059 - WARNING - Not Found: /api/user-info/
+2025-12-23 01:12:38,449 - WARNING - Not Found: /api/user-info/
+2025-12-23 01:13:18,560 - WARNING - Not Found: /api/user-info/
+2025-12-23 01:21:49,983 - WARNING - Unauthorized: /api/submit-review/
+2025-12-23 01:22:07,120 - WARNING - Not Found: /api/user-info/
+2025-12-23 01:22:32,120 - WARNING - Not Found: /api/user-info/
+2025-12-23 02:01:54,249 - WARNING - Unauthorized: /api/submit-review/
+2025-12-23 02:07:43,328 - INFO - C:\Users\user\OneDrive\Documents\Desktop\DomoAnalitic\Domo Project\moderation\views.py changed, reloading.
+2025-12-23 02:07:56,948 - WARNING - Unauthorized: /api/submit-review/
+2025-12-23 02:11:29,446 - INFO - C:\Users\user\OneDrive\Documents\Desktop\DomoAnalitic\Domo Project\mysite\settings.py changed, reloading.
+2025-12-23 02:16:25,114 - INFO - C:\Users\user\OneDrive\Documents\Desktop\DomoAnalitic\Domo Project\mysite\settings.py changed, reloading.
+OpenAI Rate Limit: Error code: 429 - {'error': {'message': 'Too Many Requests', 'type': 'invalid_request_error', 'param': None, 'code': None}}
+2025-12-23 02:19:39,056 - ERROR - OpenAI Rate Limit: Error code: 429 - {'error': {'message': 'Too Many Requests', 'type': 'invalid_request_error', 'param': None, 'code': None}}
